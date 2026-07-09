@@ -1,0 +1,6 @@
+28/7
+TWO POINTER
+
+
+1)https://leetcode.com/problems/3sum/description/?envType=problem-list-v2&envId=two-pointers
+2)https://leetcode.com/problems/4sum/description/?envType=problem-list-v2&envId=two-pointers

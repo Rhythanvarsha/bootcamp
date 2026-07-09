@@ -1,0 +1,6 @@
+[]  ->captures
+       [=] ->captures by value
+       [&]->captures by reference
+       []->without captures(the variables outside lambda func cannot be accessd inside lambda func)
+       always lambda satmnt returns something
+       provide a varibale and assign this lambda func to it declare with auto keyword"https://chatgpt.com/share/682d6a0b-c160-8002-ad41-be409c6b6dca"

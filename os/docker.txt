@@ -1,0 +1,3 @@
+syntax->docker pull -image -g -b 80:80 image_name  (here with size we can pull images)
+syntax->docker pull -image 
+dockers push filename
